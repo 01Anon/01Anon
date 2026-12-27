@@ -57,8 +57,10 @@ I focus on designing clean backend architectures, RESTful APIs, and full-stack w
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=01Anon&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=01Anon&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+  <img src="https://streak-stats.demolab.com?user=01Anon&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165" />
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=01Anon&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" width="95%" />
 </p>
 
 ---
