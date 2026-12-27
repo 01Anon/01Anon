@@ -4,7 +4,7 @@
 
 I focus on designing clean backend architectures, RESTful APIs, and full-stack web applications—mostly in **Java / Spring Boot** and **Python / FastAPI**. Currently preparing for entry-level **SDE / Backend Engineering** roles.
 
-📍 Pune, India &nbsp;|&nbsp; 💼 Open to SDE / SWE Opportunities &nbsp;|&nbsp; 
+📍 Pune, India &nbsp;|&nbsp; 💼 Open to SDE / SWE Opportunities &nbsp;|&nbsp; 📧 [your-email@example.com](mailto:utkarshsbendale@gmail.com)
 
 ---
 
