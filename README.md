@@ -101,9 +101,6 @@ I build end-to-end web applications—from **clean, responsive frontends** (Reac
 
 ### 📊 GitHub Activity
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=01Anon&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165" />
-  <br /><br />
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=01Anon&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" width="95%" />
 </div>
 
